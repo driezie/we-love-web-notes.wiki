@@ -1,0 +1,1 @@
+Ik ben aanwezig geweest bij deze prachtige presentatie. Deze werdt gehouden door een dove vrouw en was heel interessant om naar te luisteren.
