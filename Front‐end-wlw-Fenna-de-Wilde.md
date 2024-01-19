@@ -12,7 +12,7 @@ Waar zij vooral op let:
 - aria-atomic = true (herhaald het tekst na het is aangepast.)
 - list items <ul> niet laten zien met carrousel
 - Toegankelijke carrousel
--- max-wth 60ch <p> tag
+- max-width 60ch <p> tag
 
 
 
