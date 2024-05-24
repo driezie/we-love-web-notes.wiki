@@ -119,3 +119,6 @@ Het gaat niet altijd over programeren. Je moet ook goed en snel keuzes kunnen ma
 
 
 
+
+
+
