@@ -9,6 +9,8 @@ Aim of this talk:
 
 ## Backstory
 9 years ago in amsterdam he did BSSA. Tech people who were unenployed on young ages.
+His students wanted to learn more but there wasnt a good curses that you can follow. It was mostly old or takes long time.
+
 
 
 
